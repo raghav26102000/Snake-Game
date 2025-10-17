@@ -11,11 +11,8 @@ function GameOver(props) {
       }}>
       <div id='GameOver' style={{ fontSize: props.width / 15 }}>
         <div id='GameOverText'>GAME OVER</div>
-        <div>Your score: {props.score}</div>
-        <div>
-          {props.newHighScore ? 'New local ' : 'Local '}high score:{' '}
-          {props.highScore}
-        </div>
+        <div>Player 1 score: {props.score1}</div>
+        <div>Player 2 score: {props.score2}</div>
         <div id='PressSpaceText'>Press Space to restart</div>
       </div>
     </div>
